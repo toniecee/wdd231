@@ -67,7 +67,7 @@ h3 {
     position: relative;
 }
 
-.header-inner {
+.header-bar {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -75,7 +75,7 @@ h3 {
     gap: 1rem;
 }
 
-.brand {
+.site-brand {
     color: var(--surface);
     text-decoration: none;
     font-family: var(--font-heading);
@@ -83,7 +83,7 @@ h3 {
     font-size: 1.05rem;
 }
 
-.menu-btn {
+.drawer-toggle {
     background: transparent;
     color: var(--surface);
     border: 1px solid rgba(255, 255, 255, 0.45);
@@ -107,7 +107,7 @@ h3 {
     display: block;
 }
 
-.nav-list {
+.nav-links {
     list-style: none;
     margin: 0;
     padding: 0.5rem 1rem 1rem;
@@ -116,7 +116,7 @@ h3 {
     gap: 0.25rem;
 }
 
-.nav-list a {
+.nav-links a {
     display: block;
     color: var(--surface);
     text-decoration: none;
@@ -125,12 +125,12 @@ h3 {
     font-weight: 600;
 }
 
-.nav-list a:hover,
-.nav-list a:focus-visible {
+.nav-links a:hover,
+.nav-links a:focus-visible {
     background-color: rgba(255, 255, 255, 0.14);
 }
 
-.nav-list a.active {
+.nav-links a.active {
     background-color: var(--accent);
     color: var(--surface);
 }
@@ -144,7 +144,7 @@ main {
     margin-bottom: 1.75rem;
 }
 
-.eyebrow {
+.section-kicker {
     text-transform: uppercase;
     letter-spacing: 0.06em;
     font-size: 0.82rem;
@@ -153,7 +153,7 @@ main {
     margin: 0 0 0.4rem;
 }
 
-.hero-panel {
+.farm-banner {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.25rem;
@@ -165,39 +165,39 @@ main {
     margin-bottom: 1.5rem;
 }
 
-.hero-media-wrap {
+.banner-photo-wrap {
     margin-bottom: 2rem;
 }
 
-.hero-media {
+.banner-photo {
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
     border-radius: 6px;
 }
 
-.pillar-img {
+.pillar-photo {
     width: 100%;
     aspect-ratio: 3 / 2;
     object-fit: cover;
     border-radius: 6px;
 }
 
-.hero-status {
+.bookmark-panel {
     background-color: var(--surface-alt);
     border: 1px solid var(--border);
     border-radius: 6px;
     padding: 1.15rem;
 }
 
-.hero-actions {
+.cta-group {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
     margin-top: 1.25rem;
 }
 
-.action-btn {
+.control-link {
     display: inline-block;
     font-family: var(--font-body);
     font-weight: 700;
@@ -208,39 +208,39 @@ main {
     cursor: pointer;
 }
 
-.btn-solid {
+.control-primary {
     background-color: var(--primary);
     color: var(--surface);
 }
 
-.btn-solid:hover,
-.btn-solid:focus-visible {
+.control-primary:hover,
+.control-primary:focus-visible {
     background-color: var(--primary-dark);
 }
 
-.btn-outline {
+.control-secondary {
     background-color: var(--surface);
     color: var(--accent);
     border-color: var(--accent);
 }
 
-.btn-outline:hover,
-.btn-outline:focus-visible {
+.control-secondary:hover,
+.control-secondary:focus-visible {
     background-color: var(--accent);
     color: var(--surface);
 }
 
-.inline-link {
+.text-link {
     color: var(--accent);
     font-weight: 700;
 }
 
-.pillars-section,
-.featured-section {
+.pillars-band,
+.featured-band {
     margin-bottom: 2.25rem;
 }
 
-.section-header {
+.band-heading-row {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -249,16 +249,16 @@ main {
     margin-bottom: 1rem;
 }
 
-.two-col-grid,
-.cards-grid {
+.paired-layout,
+.catalog-layout {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.25rem;
 }
 
-.info-card,
-.guide-card,
-.summary-box {
+.pillar-box,
+.guide-item,
+.notes-panel {
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: 8px;
@@ -268,7 +268,7 @@ main {
     gap: 0.65rem;
 }
 
-.topic-tag {
+.category-pill {
     align-self: flex-start;
     background-color: var(--surface-alt);
     color: var(--primary-dark);
@@ -279,7 +279,7 @@ main {
     border-radius: 999px;
 }
 
-.card-meta {
+.entry-specs {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -287,7 +287,7 @@ main {
     color: var(--text-muted);
 }
 
-.card-actions {
+.entry-controls {
     margin-top: auto;
     padding-top: 0.5rem;
     display: flex;
@@ -296,7 +296,7 @@ main {
 }
 
 /* Filter Controls */
-.filter-bar {
+.search-controls {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
@@ -304,11 +304,11 @@ main {
     margin-bottom: 1.5rem;
 }
 
-.filter-bar input,
-.filter-bar select,
-.form-card input,
-.form-card select,
-.form-card textarea {
+.search-controls input,
+.search-controls select,
+.request-sheet input,
+.request-sheet select,
+.request-sheet textarea {
     font-family: var(--font-body);
     font-size: 1rem;
     padding: 0.55rem 0.75rem;
@@ -319,13 +319,13 @@ main {
 }
 
 /* Form Layout */
-.survey-layout {
+.request-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.5rem;
 }
 
-.form-card {
+.request-sheet {
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: 8px;
@@ -335,18 +335,18 @@ main {
     gap: 1rem;
 }
 
-.field-group {
+.field-row {
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
 }
 
-.field-group label {
+.field-row label {
     font-weight: 700;
 }
 
 /* Modal Dialog */
-.detail-dialog {
+.dialog-box {
     max-width: 540px;
     width: calc(100% - 2rem);
     border: 1px solid var(--border);
@@ -356,22 +356,22 @@ main {
     color: var(--text);
 }
 
-.detail-dialog::backdrop {
+.dialog-box::backdrop {
     background-color: rgba(20, 30, 24, 0.6);
 }
 
-.dialog-body {
+.dialog-inner {
     padding: 1.5rem;
 }
 
-.dialog-top {
+.dialog-header-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 0.75rem;
 }
 
-.close-btn {
+.dismiss-btn {
     background: transparent;
     border: 1px solid var(--border);
     border-radius: 4px;
@@ -382,20 +382,20 @@ main {
     color: var(--text);
 }
 
-.meta-list div {
+.spec-definitions div {
     margin-bottom: 0.6rem;
 }
 
-.meta-list dt {
+.spec-definitions dt {
     font-weight: 700;
     color: var(--primary);
 }
 
-.meta-list dd {
+.spec-definitions dd {
     margin: 0.15rem 0 0;
 }
 
-.dialog-actions {
+.dialog-footer-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
@@ -409,23 +409,23 @@ main {
     padding-block: 1.5rem;
 }
 
-.footer-inner {
+.footer-bar {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
 }
 
-.footer-inner p {
+.footer-bar p {
     margin: 0;
 }
 
-.footer-links {
+.footer-nav {
     display: flex;
     flex-wrap: wrap;
     gap: 1.25rem;
 }
 
-.footer-links a {
+.footer-nav a {
     color: var(--surface);
     font-weight: 600;
 }

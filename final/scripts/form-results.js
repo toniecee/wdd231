@@ -10,6 +10,14 @@ const fields = [
     { key: "notes", label: "Measurement & Quality Notes" }
 ];
 
+function escapeHtml(text) {
+    return text
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+}
+
 if (container) {
     const hasValues = fields.some((field) => params.has(field.key));
 
@@ -18,19 +26,19 @@ if (container) {
     } else {
         container.innerHTML = `
             <h2>Request Summary</h2>
-            <dl class="meta-list">
+            <dl class="spec-definitions">
                 ${fields
-                    .map((field) => {
-                        const rawValue = (params.get(field.key) || "").trim();
-                        const displayValue = rawValue || "Not provided";
-                        return `
+                .map((field) => {
+                    const rawValue = (params.get(field.key) || "").trim();
+                    const displayValue = rawValue ? escapeHtml(rawValue) : "Not provided";
+                    return `
                             <div>
                                 <dt>${field.label}</dt>
                                 <dd>${displayValue}</dd>
                             </div>
                         `;
-                    })
-                    .join("")}
+                })
+                .join("")}
             </dl>
         `;
     }

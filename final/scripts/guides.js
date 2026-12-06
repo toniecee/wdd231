@@ -45,18 +45,18 @@ function updateSavedSummary() {
 
 function renderCardMarkup(entry, isSaved) {
     return `
-        <article class="guide-card" data-id="${entry.id}">
-            <span class="badge">${entry.category}</span>
+        <article class="guide-item" data-id="${entry.id}">
+            <span class="category-pill">${entry.category}</span>
             <h3>${entry.title}</h3>
             <p>${entry.summary}</p>
-            <ul class="card-meta">
+            <ul class="entry-specs">
                 <li><strong>Focus:</strong> ${entry.focusArea}</li>
                 <li><strong>Standard:</strong> ${entry.metricStandard}</li>
                 <li><strong>Check:</strong> ${entry.verificationRule}</li>
             </ul>
-            <div class="card-actions">
-                <button type="button" class="btn btn-primary details-btn" data-id="${entry.id}">Inspect Details</button>
-                <button type="button" class="btn btn-secondary save-btn" data-id="${entry.id}">${isSaved ? "Saved" : "Save"}</button>
+            <div class="entry-controls">
+                <button type="button" class="control-link control-primary details-btn" data-id="${entry.id}">Inspect Details</button>
+                <button type="button" class="control-link control-secondary save-btn" data-id="${entry.id}">${isSaved ? "Saved" : "Save"}</button>
             </div>
         </article>
     `;
