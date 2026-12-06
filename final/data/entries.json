@@ -1,0 +1,146 @@
+[
+  {
+    "id": "crop-01",
+    "title": "Cassava Stem Selection & Planting",
+    "category": "Crop Production",
+    "focusArea": "Cassava",
+    "metricStandard": "10,000–12,500 cuttings/ha",
+    "verificationRule": "Use disease-free 20–25 cm matured stems with 5–7 nodes.",
+    "summary": "Select healthy woody mid-stem cuttings and plant at a 45-degree angle or upright with nodes oriented upward."
+  },
+  {
+    "id": "crop-02",
+    "title": "Maize Row Spacing & Plant Stand",
+    "category": "Crop Production",
+    "focusArea": "Maize",
+    "metricStandard": "75 cm x 25 cm spacing",
+    "verificationRule": "Confirm target plant population per plot before thinning.",
+    "summary": "Maintain uniform inter-row and intra-row spacing with timely gap-filling within 10 days of emergence."
+  },
+  {
+    "id": "crop-03",
+    "title": "Oil Palm Nursery Seedling Culling",
+    "category": "Crop Production",
+    "focusArea": "Oil Palm",
+    "metricStandard": "12–14 months in polybag",
+    "verificationRule": "Cull runts, twin seedlings, and severe foliar leaf-spot cases.",
+    "summary": "Grade vigorous palms by girth and height prior to field establishment to improve early bunch yield."
+  },
+  {
+    "id": "crop-04",
+    "title": "Rice Bunding & Water Level Control",
+    "category": "Crop Production",
+    "focusArea": "Rice",
+    "metricStandard": "2–5 cm shallow standing water",
+    "verificationRule": "Check bund integrity to prevent seepage loss across plots.",
+    "summary": "Stabilize field bunds and manage water depth through tillering, panicle initiation, and grain filling."
+  },
+  {
+    "id": "crop-05",
+    "title": "Yam Set Weight & Mulch Protection",
+    "category": "Crop Production",
+    "focusArea": "Yam",
+    "metricStandard": "150–250 g set weight",
+    "verificationRule": "Treat cut surfaces with wood ash or approved protectant before planting.",
+    "summary": "Plant graded seed yams on ridges or mounds and apply dry mulch to moderate soil temperature and weeds."
+  },
+  {
+    "id": "crop-06",
+    "title": "Soil Moisture & Drainage Assessment",
+    "category": "Crop Production",
+    "focusArea": "Land Prep",
+    "metricStandard": "Friable crumb without waterlogging",
+    "verificationRule": "Note surface crusting or ponding spots during pre-plant walk.",
+    "summary": "Evaluate soil workability and surface drainage before tillage so seedbeds neither compact nor wash out."
+  },
+  {
+    "id": "crop-07",
+    "title": "Split Fertilizer Application Timing",
+    "category": "Crop Production",
+    "focusArea": "Soil Fertility",
+    "metricStandard": "2 split doses (basal + top-dress)",
+    "verificationRule": "Record exact bag weight, formulation, and application date.",
+    "summary": "Apply basal nutrients at planting and top-dress nitrogen when soil moisture supports root uptake."
+  },
+  {
+    "id": "crop-08",
+    "title": "Integrated Weed Management Window",
+    "category": "Crop Production",
+    "focusArea": "Crop Care",
+    "metricStandard": "First weeding by 21–28 DAP",
+    "verificationRule": "Log weeding method and number of weeding rounds per cycle.",
+    "summary": "Eliminate early weed competition during critical establishment weeks to protect yield potential."
+  },
+  {
+    "id": "surv-09",
+    "title": "GPS Plot Perimeter & Area Logging",
+    "category": "Field Survey",
+    "focusArea": "Land Area",
+    "metricStandard": "Hectares (ha) to 2 decimal places",
+    "verificationRule": "Walk full polygon perimeter and verify closed boundary coordinates.",
+    "summary": "Capture clean GPS boundary tracks rather than relying solely on farmer estimates of farm size."
+  },
+  {
+    "id": "surv-10",
+    "title": "Unit Standardization for Inputs",
+    "category": "Field Survey",
+    "focusArea": "Data Quality",
+    "metricStandard": "Standardized kg, L, or bags",
+    "verificationRule": "Convert local bowls, buckets, or tins using calibrated weights.",
+    "summary": "Convert informal volume measures into standard weight or volume units before aggregation."
+  },
+  {
+    "id": "surv-11",
+    "title": "Harvest Yield & Moisture Conversion",
+    "category": "Field Survey",
+    "focusArea": "Output & Yield",
+    "metricStandard": "kg/ha or bags/ha",
+    "verificationRule": "Specify whether reported weight is fresh, sun-dried, or shelled.",
+    "summary": "Record crop state at weighing alongside total harvested quantity so yield comparisons remain accurate."
+  },
+  {
+    "id": "surv-12",
+    "title": "Enumerator GPS & Timestamp Audit",
+    "category": "Field Survey",
+    "focusArea": "Data Quality",
+    "metricStandard": "100% coordinate & date check",
+    "verificationRule": "Flag missing coordinates, impossible dates, or duplicate entries.",
+    "summary": "Review submitted survey records routinely for completeness, valid dates, and realistic field locations."
+  },
+  {
+    "id": "surv-13",
+    "title": "Farmer Consent & Interview Privacy",
+    "category": "Field Survey",
+    "focusArea": "Survey Ethics",
+    "metricStandard": "Informed verbal consent logged",
+    "verificationRule": "Explain survey purpose and data use before starting questions.",
+    "summary": "Conduct interviews respectfully at a convenient time and protect respondent details during reporting."
+  },
+  {
+    "id": "surv-14",
+    "title": "Range & Consistency Cross-Checks",
+    "category": "Field Survey",
+    "focusArea": "Validation",
+    "metricStandard": "Input vs. plot size ratio check",
+    "verificationRule": "Re-verify outliers where input quantity exceeds typical plot norms.",
+    "summary": "Compare planted area, input quantities, and harvest totals together to catch transcription slips early."
+  },
+  {
+    "id": "surv-15",
+    "title": "Post-Harvest Loss & Storage Notes",
+    "category": "Field Survey",
+    "focusArea": "Post-Harvest",
+    "metricStandard": "% or bags lost to pests/spoilage",
+    "verificationRule": "Document storage structure type and drying method used.",
+    "summary": "Track handling, drying, and storage conditions to understand practical losses after harvest."
+  },
+  {
+    "id": "surv-16",
+    "title": "Supervisor Spot-Check & Feedback Loop",
+    "category": "Field Survey",
+    "focusArea": "Quality Assurance",
+    "metricStandard": "Target >95% clean record rate",
+    "verificationRule": "Share clear corrective feedback with enumerators after audits.",
+    "summary": "Pair periodic field spot-checks with targeted coaching so recurring measurement errors drop quickly."
+  }
+]

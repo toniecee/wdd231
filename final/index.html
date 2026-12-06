@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smallholder Crop Production &amp; Field Survey Guide | Home</title>
+    <meta name="description"
+        content="Practical smallholder crop management and structured field survey standards for farmers, enumerators, and agricultural planners.">
+    <meta name="author" content="Anthony Agbonoga">
+
+    <meta property="og:title" content="Smallholder Crop Production &amp; Field Survey Guide">
+    <meta property="og:description"
+        content="Browse crop practices, standardized field survey checks, and submit survey requests.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://toniecee.github.io/wdd231/final/index.html">
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script type="module" src="scripts/nav.js"></script>
+    <script type="module" src="scripts/guides.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Smallholder Crop &amp; Survey Guide</a>
+            <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle navigation menu">
+                &#9776;
+            </button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="guides.html">Guides &amp; Standards</a></li>
+                    <li><a href="survey.html">Survey Request</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-panel">
+            <div class="hero-copy">
+                <p class="eyebrow">Agronomy &amp; Survey Data Reference</p>
+                <h1>Smallholder Crop Production &amp; Field Survey Guide</h1>
+                <p>Clear field steps for crop establishment and reliable survey measurement standards so farm records
+                    stay accurate from plot measurement through harvest.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="guides.html">Explore All 16 Guides</a>
+                    <a class="btn btn-secondary" href="survey.html">Request Field Survey</a>
+                </div>
+            </div>
+            <div class="hero-status" id="saved-summary" aria-live="polite">
+                <h2>Your Saved Study Progress</h2>
+                <p id="saved-count-text">0 guides bookmarked in local storage.</p>
+                <a href="guides.html" class="inline-link">View or manage bookmarked guides</a>
+            </div>
+        </section>
+
+        <div class="hero-media-wrap">
+            <img src="images/hero-field.webp" alt="Smallholder crop rows in a cultivated field plot" class="hero-media"
+                width="1200" height="675" loading="lazy">
+        </div>
+
+        <section class="pillars-section" aria-labelledby="pillars-heading">
+            <h2 id="pillars-heading">Core Workflow Pillars</h2>
+            <div class="two-col-grid">
+                <article class="info-card">
+                    <img src="images/pillar-crops.webp" alt="Healthy young crop plants growing in rows"
+                        class="pillar-img" width="750" height="500" loading="lazy">
+                    <h3>Crop Production Practices</h3>
+                    <p>Focus on seed/stem quality, planting spacing, timely weeding, and nutrient application aligned
+                        with crop growth stages.</p>
+                </article>
+                <article class="info-card">
+                    <img src="images/pillar-survey.webp" alt="Field notes and plot measurement during a farm visit"
+                        class="pillar-img" width="750" height="500" loading="lazy">
+                    <h3>Field Survey Data Integrity</h3>
+                    <p>Standardize units, verify GPS plot boundaries, cross-check input and yield figures, and audit
+                        entries consistently.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured-section" aria-labelledby="featured-heading">
+            <div class="section-header">
+                <h2 id="featured-heading">Featured Field Guides</h2>
+                <a href="guides.html" class="inline-link">See all 16 entries</a>
+            </div>
+            <div id="featured-grid" class="cards-grid"></div>
+        </section>
+    </main>
+
+    <dialog id="detail-modal" class="detail-dialog" aria-labelledby="modal-title">
+        <div class="dialog-body">
+            <div class="dialog-top">
+                <span id="modal-category" class="badge"></span>
+                <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close modal">&times;</button>
+            </div>
+            <h2 id="modal-title"></h2>
+            <p id="modal-summary"></p>
+            <dl class="meta-list">
+                <div>
+                    <dt>Focus Area</dt>
+                    <dd id="modal-focus"></dd>
+                </div>
+                <div>
+                    <dt>Benchmark / Unit</dt>
+                    <dd id="modal-metric"></dd>
+                </div>
+                <div>
+                    <dt>Verification Rule</dt>
+                    <dd id="modal-rule"></dd>
+                </div>
+            </dl>
+            <div class="dialog-actions">
+                <button type="button" id="modal-save-btn" class="btn btn-primary">Bookmark Guide</button>
+                <button type="button" id="modal-done-btn" class="btn btn-secondary">Close</button>
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Smallholder Crop Production &amp; Field Survey Guide | Anthony
+                Agbonoga</p>
+            <nav aria-label="Footer Links" class="footer-links">
+                <a href="attributions.html">Attributions</a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">JS Walkthrough Video</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

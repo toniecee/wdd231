@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Request | Smallholder Crop Production &amp; Field Survey Guide</title>
+    <meta name="description"
+        content="Submit a smallholder crop and field survey request with target crops, plot count, and data-quality priorities.">
+    <meta name="author" content="Anthony Agbonoga">
+
+    <meta property="og:title" content="Survey Request — Smallholder Crop &amp; Survey Guide">
+    <meta property="og:description"
+        content="Plan a field survey session and review submitted parameters on the confirmation summary page.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://toniecee.github.io/wdd231/final/survey.html">
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script type="module" src="scripts/nav.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Smallholder Crop &amp; Survey Guide</a>
+            <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle navigation menu">
+                &#9776;
+            </button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="guides.html">Guides &amp; Standards</a></li>
+                    <li><a href="survey.html" class="active" aria-current="page">Survey Request</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-intro">
+            <p class="eyebrow">Field Planning Form</p>
+            <h1>Field Survey &amp; Advisory Request</h1>
+            <p>Complete the form below to prepare a survey brief. Submitting opens the confirmation summary page with
+                your submitted parameters.</p>
+        </section>
+
+        <div class="survey-layout">
+            <form action="form-action.html" method="get" class="form-card">
+                <div class="field-group">
+                    <label for="coordinator-name">Coordinator / Enumerator Name *</label>
+                    <input type="text" id="coordinator-name" name="coordinator" required autocomplete="name">
+                </div>
+
+                <div class="field-group">
+                    <label for="district-name">District / Cluster *</label>
+                    <input type="text" id="district-name" name="district" required placeholder="e.g., Uhunmwonde">
+                </div>
+
+                <div class="field-group">
+                    <label for="primary-crop">Primary Focus Area *</label>
+                    <select id="primary-crop" name="focusArea" required>
+                        <option value="">Choose one...</option>
+                        <option value="Cassava">Cassava</option>
+                        <option value="Maize">Maize</option>
+                        <option value="Oil Palm">Oil Palm</option>
+                        <option value="Rice">Rice</option>
+                        <option value="Yam">Yam</option>
+                        <option value="Multi-Crop Survey">Multi-Crop Survey</option>
+                    </select>
+                </div>
+
+                <div class="field-group">
+                    <label for="plot-target">Target Farmer Plots *</label>
+                    <input type="number" id="plot-target" name="plotCount" min="1" max="500" value="25" required>
+                </div>
+
+                <div class="field-group">
+                    <label for="survey-date">Planned Start Date *</label>
+                    <input type="date" id="survey-date" name="startDate" required>
+                </div>
+
+                <div class="field-group">
+                    <label for="notes">Measurement &amp; Quality Notes</label>
+                    <textarea id="notes" name="notes" rows="4"
+                        placeholder="Specify GPS boundary needs, unit conversions, or timing notes..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit Survey Request</button>
+            </form>
+
+            <aside class="summary-box" aria-label="Pre-submission checklist">
+                <h2>Pre-Field Checklist</h2>
+                <p>Before heading into the field, make sure your team has:</p>
+                <ul class="card-meta">
+                    <li>&#10003; Verified device GPS accuracy and battery charge</li>
+                    <li>&#10003; Agreed on standard weight/volume unit conversions</li>
+                    <li>&#10003; Prepared informed consent reminders for respondents</li>
+                    <li>&#10003; Checked range limits for plot size and yield entries</li>
+                </ul>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Smallholder Crop Production &amp; Field Survey Guide | Anthony
+                Agbonoga</p>
+            <nav aria-label="Footer Links" class="footer-links">
+                <a href="attributions.html">Attributions</a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">JS Walkthrough Video</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

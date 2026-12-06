@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guides &amp; Standards | Smallholder Crop Production &amp; Field Survey Guide</title>
+    <meta name="description"
+        content="Browse, search, and filter 16 smallholder crop production practices and field survey data-quality standards with detailed verification rules.">
+    <meta name="author" content="Anthony Agbonoga">
+
+    <meta property="og:title" content="Guides &amp; Standards — Smallholder Crop &amp; Survey Guide">
+    <meta property="og:description"
+        content="Filter crop management and field survey standards, inspect details in a modal, and bookmark key references.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://toniecee.github.io/wdd231/final/guides.html">
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script type="module" src="scripts/nav.js"></script>
+    <script type="module" src="scripts/guides.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Smallholder Crop &amp; Survey Guide</a>
+            <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle navigation menu">
+                &#9776;
+            </button>
+            <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="guides.html" class="active" aria-current="page">Guides &amp; Standards</a></li>
+                    <li><a href="survey.html">Survey Request</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-intro">
+            <p class="eyebrow">16 Reference Entries</p>
+            <h1>Crop Production &amp; Field Survey Guides</h1>
+            <p>Filter by category or search by crop, unit standard, or audit check. Select any entry to open its full
+                specification modal or bookmark it for offline reference.</p>
+        </section>
+
+        <section class="filter-bar" aria-label="Filter guides">
+            <label for="search-input" class="field-group">
+                <span>Search Entries</span>
+                <input type="search" id="search-input" placeholder="e.g., cassava, GPS, yield, spacing">
+            </label>
+
+            <label for="category-select" class="field-group">
+                <span>Category</span>
+                <select id="category-select">
+                    <option value="all">All Categories</option>
+                    <option value="Crop Production">Crop Production</option>
+                    <option value="Field Survey">Field Survey</option>
+                </select>
+            </label>
+
+            <label class="checkbox-inline">
+                <input type="checkbox" id="saved-only-checkbox">
+                <span>Bookmarked only (<span id="bookmark-count">0</span>)</span>
+            </label>
+        </section>
+
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+        <section id="guides-grid" class="cards-grid" aria-label="Guide entries"></section>
+    </main>
+
+    <dialog id="detail-modal" class="detail-dialog" aria-labelledby="modal-title">
+        <div class="dialog-body">
+            <div class="dialog-top">
+                <span id="modal-category" class="badge"></span>
+                <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close modal">&times;</button>
+            </div>
+            <h2 id="modal-title"></h2>
+            <p id="modal-summary"></p>
+            <dl class="meta-list">
+                <div>
+                    <dt>Focus Area</dt>
+                    <dd id="modal-focus"></dd>
+                </div>
+                <div>
+                    <dt>Benchmark / Unit</dt>
+                    <dd id="modal-metric"></dd>
+                </div>
+                <div>
+                    <dt>Verification Rule</dt>
+                    <dd id="modal-rule"></dd>
+                </div>
+            </dl>
+            <div class="dialog-actions">
+                <button type="button" id="modal-save-btn" class="btn btn-primary">Bookmark Guide</button>
+                <button type="button" id="modal-done-btn" class="btn btn-secondary">Close</button>
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Smallholder Crop Production &amp; Field Survey Guide | Anthony
+                Agbonoga</p>
+            <nav aria-label="Footer Links" class="footer-links">
+                <a href="attributions.html">Attributions</a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">JS Walkthrough Video</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>
