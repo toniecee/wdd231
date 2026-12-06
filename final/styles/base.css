@@ -55,7 +55,7 @@ h3 {
     font-size: 1.15rem;
 }
 
-.container {
+.site-wrap {
     width: min(1140px, 100% - 2rem);
     margin-inline: auto;
 }
@@ -162,7 +162,25 @@ main {
     border-left: 5px solid var(--primary);
     border-radius: 8px;
     padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-media-wrap {
     margin-bottom: 2rem;
+}
+
+.hero-media {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.pillar-img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 6px;
 }
 
 .hero-status {
@@ -179,7 +197,7 @@ main {
     margin-top: 1.25rem;
 }
 
-.btn {
+.action-btn {
     display: inline-block;
     font-family: var(--font-body);
     font-weight: 700;
@@ -190,24 +208,24 @@ main {
     cursor: pointer;
 }
 
-.btn-primary {
+.btn-solid {
     background-color: var(--primary);
     color: var(--surface);
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible {
+.btn-solid:hover,
+.btn-solid:focus-visible {
     background-color: var(--primary-dark);
 }
 
-.btn-secondary {
+.btn-outline {
     background-color: var(--surface);
     color: var(--accent);
     border-color: var(--accent);
 }
 
-.btn-secondary:hover,
-.btn-secondary:focus-visible {
+.btn-outline:hover,
+.btn-outline:focus-visible {
     background-color: var(--accent);
     color: var(--surface);
 }
@@ -250,7 +268,7 @@ main {
     gap: 0.65rem;
 }
 
-.badge {
+.topic-tag {
     align-self: flex-start;
     background-color: var(--surface-alt);
     color: var(--primary-dark);
@@ -410,67 +428,4 @@ main {
 .footer-links a {
     color: var(--surface);
     font-weight: 600;
-}
-
-/* Larger Screens */
-@media (min-width: 768px) {
-    .menu-btn {
-        display: none;
-    }
-
-    .primary-nav {
-        display: block;
-        position: static;
-        background: transparent;
-    }
-
-    .nav-list {
-        flex-direction: row;
-        padding: 0;
-        gap: 0.5rem;
-    }
-
-    .hero-panel {
-        grid-template-columns: 2fr 1fr;
-        align-items: center;
-    }
-
-    .two-col-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .cards-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .survey-layout {
-        grid-template-columns: 2fr 1fr;
-        align-items: start;
-    }
-
-    .footer-inner {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
-}
-
-@media (min-width: 1024px) {
-    .cards-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
-.hero-media {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    border-radius: 6px;
-}
-
-.pillar-img {
-    width: 100%;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-    border-radius: 6px;
 }

@@ -1,0 +1,47 @@
+@media (min-width: 768px) {
+    .menu-btn {
+        display: none;
+    }
+
+    .primary-nav {
+        display: block;
+        position: static;
+        background: transparent;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        padding: 0;
+        gap: 0.5rem;
+    }
+
+    .hero-panel {
+        grid-template-columns: 2fr 1fr;
+        align-items: center;
+    }
+
+    .two-col-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .survey-layout {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+
+    .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+@media (min-width: 1024px) {
+    .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
