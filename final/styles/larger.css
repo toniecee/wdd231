@@ -1,15 +1,15 @@
 @media (min-width: 768px) {
-    .menu-btn {
+    .hamburger {
         display: none;
     }
 
-    .primary-nav {
+    .site-menu {
         display: block;
         position: static;
         background: transparent;
     }
 
-    .nav-list {
+    .menu-items {
         flex-direction: row;
         flex-wrap: wrap;
         padding: 0;
@@ -21,7 +21,7 @@
         align-items: center;
     }
 
-    .two-col-grid {
+    .pair-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 

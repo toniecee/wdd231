@@ -29,14 +29,14 @@
 
 <body>
     <header class="site-header">
-        <div class="site-container header-inner">
-            <a class="brand" href="index.html">Smallholder Crop &amp; Survey Guide</a>
-            <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="primary-nav"
+        <div class="page-wrap header-inner">
+            <a class="site-title" href="index.html">Smallholder Crop &amp; Survey Guide</a>
+            <button type="button" id="menu-btn" class="hamburger" aria-expanded="false" aria-controls="primary-nav"
                 aria-label="Toggle navigation menu">
                 &#9776;
             </button>
-            <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
-                <ul class="nav-list">
+            <nav id="primary-nav" class="site-menu" aria-label="Primary Navigation">
+                <ul class="menu-items">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="guides.html">Guides &amp; Standards</a></li>
                     <li><a href="survey.html" class="current-page" aria-current="page">Survey Request</a></li>
@@ -45,7 +45,7 @@
         </div>
     </header>
 
-    <main class="site-container">
+    <main class="page-wrap">
         <section class="page-intro">
             <p class="eyebrow">Field Planning Form</p>
             <h1>Field Survey &amp; Advisory Request</h1>
@@ -54,7 +54,7 @@
         </section>
 
         <div class="survey-layout">
-            <form action="form-action.html" method="get" class="form-card">
+            <form action="form-action.html" method="get" class="survey-panel">
                 <div class="field-group">
                     <label for="coordinator-name">Coordinator / Enumerator Name *</label>
                     <input type="text" id="coordinator-name" name="coordinator" required autocomplete="name">
@@ -94,13 +94,13 @@
                         placeholder="Specify GPS boundary needs, unit conversions, or timing notes..."></textarea>
                 </div>
 
-                <button type="submit" class="field-btn field-btn-primary">Submit Survey Request</button>
+                <button type="submit" class="action-link action-solid">Submit Survey Request</button>
             </form>
 
             <aside class="summary-box" aria-label="Pre-submission checklist">
                 <h2>Pre-Field Checklist</h2>
                 <p>Before heading into the field, make sure your team has:</p>
-                <ul class="card-meta">
+                <ul class="checklist">
                     <li>&#10003; Verified device GPS accuracy and battery charge</li>
                     <li>&#10003; Agreed on standard weight/volume unit conversions</li>
                     <li>&#10003; Prepared informed consent reminders for respondents</li>
@@ -111,7 +111,7 @@
     </main>
 
     <footer class="site-footer">
-        <div class="site-container footer-inner">
+        <div class="page-wrap footer-inner">
             <p>&copy; <span id="year">2026</span> Smallholder Crop Production &amp; Field Survey Guide | Anthony
                 Agbonoga</p>
             <nav aria-label="Footer Links" class="footer-links">

@@ -55,7 +55,7 @@ h3 {
     font-size: 1.15rem;
 }
 
-.site-container {
+.page-wrap {
     width: min(1140px, calc(100% - 2rem));
     margin-inline: auto;
 }
@@ -75,7 +75,7 @@ h3 {
     padding-block: 0.75rem;
 }
 
-.brand {
+.site-title {
     color: var(--surface);
     text-decoration: none;
     font-family: var(--font-heading);
@@ -83,7 +83,7 @@ h3 {
     font-size: 1.05rem;
 }
 
-.menu-btn {
+.hamburger {
     background: transparent;
     color: var(--surface);
     border: 1px solid rgba(255, 255, 255, 0.45);
@@ -94,7 +94,7 @@ h3 {
     flex-shrink: 0;
 }
 
-.primary-nav {
+.site-menu {
     display: none;
     position: absolute;
     top: 100%;
@@ -104,11 +104,11 @@ h3 {
     z-index: 20;
 }
 
-.primary-nav.open {
+.site-menu.open {
     display: block;
 }
 
-.nav-list {
+.menu-items {
     list-style: none;
     margin: 0;
     padding: 0.5rem 1rem 1rem;
@@ -117,7 +117,7 @@ h3 {
     gap: 0.25rem;
 }
 
-.nav-list a {
+.menu-items a {
     display: block;
     color: var(--surface);
     text-decoration: none;
@@ -126,12 +126,12 @@ h3 {
     font-weight: 600;
 }
 
-.nav-list a:hover,
-.nav-list a:focus-visible {
+.menu-items a:hover,
+.menu-items a:focus-visible {
     background-color: rgba(255, 255, 255, 0.14);
 }
 
-.nav-list a.current-page {
+.menu-items a.current-page {
     background-color: var(--accent);
     color: var(--surface);
 }
@@ -194,7 +194,7 @@ main {
 }
 
 .control-link,
-.field-btn {
+.action-link {
     display: inline-block;
     font-family: var(--font-body);
     font-weight: 700;
@@ -208,29 +208,29 @@ main {
 }
 
 .control-primary,
-.field-btn-primary {
+.action-solid {
     background-color: var(--primary);
     color: var(--surface);
 }
 
 .control-primary:hover,
-.field-btn-primary:hover,
+.action-solid:hover,
 .control-primary:focus-visible,
-.field-btn-primary:focus-visible {
+.action-solid:focus-visible {
     background-color: var(--primary-dark);
 }
 
 .control-secondary,
-.field-btn-secondary {
+.action-outline {
     background-color: var(--surface);
     color: var(--accent);
     border-color: var(--accent);
 }
 
 .control-secondary:hover,
-.field-btn-secondary:hover,
+.action-outline:hover,
 .control-secondary:focus-visible,
-.field-btn-secondary:focus-visible {
+.action-outline:focus-visible {
     background-color: var(--accent);
     color: var(--surface);
 }
@@ -254,14 +254,14 @@ main {
     margin-bottom: 1rem;
 }
 
-.two-col-grid,
+.pair-grid,
 .cards-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
 }
 
-.info-card,
+.pillar-item,
 .guide-item,
 .summary-box {
     background-color: var(--surface);
@@ -311,9 +311,9 @@ main {
 
 .filter-bar input[type="search"],
 .filter-bar select,
-.form-card input,
-.form-card select,
-.form-card textarea {
+.survey-panel input,
+.survey-panel select,
+.survey-panel textarea {
     font-family: var(--font-body);
     font-size: 1rem;
     padding: 0.55rem 0.75rem;
@@ -329,7 +329,7 @@ main {
     gap: 1.5rem;
 }
 
-.form-card {
+.survey-panel {
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: 8px;
@@ -376,7 +376,7 @@ main {
     margin-bottom: 0.75rem;
 }
 
-.close-btn {
+.dialog-x {
     background: transparent;
     border: 1px solid var(--border);
     border-radius: 4px;
@@ -437,8 +437,8 @@ main {
     font-weight: 600;
 }
 
-.hero-copy, .hero-status, .info-card, .guide-item,
-.form-card, .summary-box, .field-group, .brand {
+.hero-copy, .hero-status, .pillar-item, .guide-item,
+.survey-panel, .summary-box, .field-group, .site-title {
     min-width: 0;
     overflow-wrap: anywhere;
 }
@@ -448,13 +448,13 @@ main {
     min-width: 0;
 }
 
-.checkbox-inline { display: flex; align-items: center; gap: 0.5rem; }
+.bookmark-option { display: flex; align-items: center; gap: 0.5rem; }
 
 .results-count { color: var(--muted-text); font-weight: 600; margin-bottom: 1rem; }
 
-.card-meta { padding-left: 1.25rem; }
+.checklist { padding-left: 1.25rem; }
 
-.card-meta li { margin-bottom: 0.75rem; }
+.checklist li { margin-bottom: 0.75rem; }
 
 button, input, select, textarea { font: inherit; }
 
