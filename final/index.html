@@ -31,7 +31,7 @@
 
 <body>
     <header class="site-header">
-        <div class="container header-inner">
+        <div class="site-container header-inner">
             <a class="brand" href="index.html">Smallholder Crop &amp; Survey Guide</a>
             <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="primary-nav"
                 aria-label="Toggle navigation menu">
@@ -47,7 +47,7 @@
         </div>
     </header>
 
-    <main class="container">
+    <main class="site-container">
         <section class="hero-panel">
             <div class="hero-copy">
                 <p class="eyebrow">Agronomy &amp; Survey Data Reference</p>
@@ -55,8 +55,8 @@
                 <p>Clear field steps for crop establishment and reliable survey measurement standards so farm records
                     stay accurate from plot measurement through harvest.</p>
                 <div class="hero-actions">
-                    <a class="btn btn-primary" href="guides.html">Explore All 16 Guides</a>
-                    <a class="btn btn-secondary" href="survey.html">Request Field Survey</a>
+                    <a class="field-btn field-btn-primary" href="guides.html">Explore All 16 Guides</a>
+                    <a class="field-btn field-btn-secondary" href="survey.html">Request Field Survey</a>
                 </div>
             </div>
             <div class="hero-status" id="saved-summary" aria-live="polite">
@@ -103,7 +103,7 @@
     <dialog id="detail-modal" class="detail-dialog" aria-labelledby="modal-title">
         <div class="dialog-body">
             <div class="dialog-top">
-                <span id="modal-category" class="badge"></span>
+                <span id="modal-category" class="guide-category"></span>
                 <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close modal">&times;</button>
             </div>
             <h2 id="modal-title"></h2>
@@ -123,14 +123,14 @@
                 </div>
             </dl>
             <div class="dialog-actions">
-                <button type="button" id="modal-save-btn" class="btn btn-primary">Bookmark Guide</button>
-                <button type="button" id="modal-done-btn" class="btn btn-secondary">Close</button>
+                <button type="button" id="modal-save-btn" class="field-btn field-btn-primary">Bookmark Guide</button>
+                <button type="button" id="modal-done-btn" class="field-btn field-btn-secondary">Close</button>
             </div>
         </div>
     </dialog>
 
     <footer class="site-footer">
-        <div class="container footer-inner">
+        <div class="site-container footer-inner">
             <p>&copy; <span id="year">2026</span> Smallholder Crop Production &amp; Field Survey Guide | Anthony
                 Agbonoga</p>
             <nav aria-label="Footer Links" class="footer-links">

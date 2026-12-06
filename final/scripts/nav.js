@@ -10,5 +10,7 @@ if (menuBtn && primaryNav) {
     menuBtn.addEventListener("click", () => {
         const isOpen = primaryNav.classList.toggle("open");
         menuBtn.setAttribute("aria-expanded", String(isOpen));
+        menuBtn.textContent = isOpen ? "×" : "☰";
+        menuBtn.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
     });
 }
