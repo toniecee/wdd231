@@ -7,7 +7,7 @@
     --surface: #ffffff;
     --surface-alt: #eef2ed;
     --text: #1e2923;
-    --text-muted: #47554d;
+    --muted-text: #47554d;
     --border: #cbd5ce;
     --font-heading: "Merriweather", Georgia, serif;
     --font-body: "Source Sans 3", Arial, sans-serif;
@@ -131,7 +131,7 @@ h3 {
     background-color: rgba(255, 255, 255, 0.14);
 }
 
-.nav-list a.active {
+.nav-list a.current-page {
     background-color: var(--accent);
     color: var(--surface);
 }
@@ -290,7 +290,7 @@ main {
     margin: 0;
     padding: 0;
     font-size: 0.94rem;
-    color: var(--text-muted);
+    color: var(--muted-text);
 }
 
 .entry-controls {
@@ -317,7 +317,7 @@ main {
     font-family: var(--font-body);
     font-size: 1rem;
     padding: 0.55rem 0.75rem;
-    border: 1px solid var(--text-muted);
+    border: 1px solid var(--muted-text);
     border-radius: 5px;
     background-color: var(--surface);
     color: var(--text);
@@ -450,7 +450,7 @@ main {
 
 .checkbox-inline { display: flex; align-items: center; gap: 0.5rem; }
 
-.results-count { color: var(--text-muted); font-weight: 600; margin-bottom: 1rem; }
+.results-count { color: var(--muted-text); font-weight: 600; margin-bottom: 1rem; }
 
 .card-meta { padding-left: 1.25rem; }
 
